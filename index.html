@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Admin Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>  
+<div class="flex min-h-screen">
+<aside id="sidebar"
+class="w-64 bg-sky-100 p-6 fixed md:static h-screen
+transform -translate-x-full md:translate-x-0
+transition-transform duration-300 ease-in-out">
+        <h1 class="text-4xl font-bold mb-8">SkillNest</h1>
+        <nav class="flex flex-col gap-4 ">
+            <a href="#" class="text-xl rounded-lg p-3 hover:bg-blue-900">Dashboard</a>
+            <a href="#" class="text-xl rounded-lg p-3 hover:bg-blue-900">My Courses</a>
+            <a href="#" class="text-xl rounded-lg p-3 hover:bg-blue-900">Mock Test</a>
+            <a href="#" class="text-xl rounded-lg p-3 hover:bg-blue-900">Notes</a>
+            <a href="#" class="text-xl rounded-lg p-3 hover:bg-blue-900">Inbox</a>
+        </nav>
+    </aside>
+<div class="flex-1 md:ml-64">
+        <header class="flex justify-between items-center px-8 py-4 shadow bg-white">
+            <button id="menuBtn"
+        class="md:hidden p-2 bg-blue-600 text-white rounded">
+    ☰
+</button>
+            <h1 class="text-3xl font-bold text-blue-700">  Dashboard </h1>
+            <nav class="flex gap-10 text-xl">
+                <a href="#" class="text-xl hover:bg-blue-300 w-10 h-10 rounded-full flex items-center justify-center bg-blue-600 ">G</a>
+            </nav>
+        </header>
+        <main class="p-8">
+<div class="flex flex-wrap gap-6 mb-8">
+    <div class="bg-white rounded-xl shadow-lg p-6 flex-1 min-w-[220px] hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+        <h3 class="text-gray-500 text-sm">Enrolled Courses</h3>
+        <p class="text-3xl font-bold mt-2">8</p>
+        <span class="inline-block mt-2 px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm"> +2 This Month</span>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-6 flex-1 min-w-[220px] hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+        <h3 class="text-gray-500 text-sm">Assignments Completed</h3>
+        <p class="text-3xl font-bold mt-2">24</p>
+        <span class="inline-block mt-2 px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">+5 This Week</span>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-6 flex-1 min-w-[220px] hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+        <h3 class="text-gray-500 text-sm">Study Hours</h3>
+        <p class="text-3xl font-bold mt-2">120 hrs</p>
+        <span class="inline-block mt-2 px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-sm"> +10 hrs</span>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-6 flex-1 min-w-[220px] hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+        <h3 class="text-gray-500 text-sm"> Average Score</h3>
+        <p class="text-3xl font-bold mt-2">92%</p>
+        <span class="inline-block mt-2 px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">+3%</span>
+    </div>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+    <h2 class="text-xl font-semibold mb-4">Weekly Learning Progress</h2>
+    <div class="h-64 border-2 border-dashed border-gray-300 rounded-lg flex items-center justify-center text-gray-500">  <img src="images/piechart.png"
+         alt="Pie Chart"
+         class="w-64 h-60 mx-auto"></div>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-6 mb-8 overflow-x-auto">
+    <h2 class="text-xl font-semibold mb-4"> Recent Courses</h2>
+    <table class="w-full border-collapse">
+        <thead>
+            <tr class="bg-gray-100">
+                <th class="p-3 text-left">Course</th>
+                <th class="p-3 text-left">Progress</th>
+                <th class="p-3 text-left">Instructor</th>
+                <th class="p-3 text-left">Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="even:bg-gray-50">
+                <td class="p-3">Java Programming</td>
+                <td class="p-3">80%</td>
+                <td class="p-3">John</td>
+                <td class="p-3">
+                    <span class="bg-green-100 text-green-700 px-2 py-1 rounded"> Active</span>
+                </td>
+            </tr>
+            <tr class="even:bg-gray-50">
+                <td class="p-3">HTML & CSS</td>
+                <td class="p-3">100%</td>
+                <td class="p-3">Sarah</td>
+                <td class="p-3">
+                    <span class="bg-blue-100 text-blue-700 px-2 py-1 rounded">
+                        Completed
+                    </span>
+                </td>
+            </tr>
+            <tr class="even:bg-gray-50">
+                <td class="p-3">JavaScript</td>
+                <td class="p-3">65%</td>
+                <td class="p-3">David</td>
+                <td class="p-3">
+                    <span class="bg-yellow-100 text-yellow-700 px-2 py-1 rounded">Pending</span>
+                </td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr class="bg-gray-100">
+                <td colspan="4" class="p-3 font-semibold">Total Courses: 3</td>
+            </tr>
+        </tfoot>
+    </table>
+</div>
+<div class="mb-8">
+    <h2 class="text-xl font-semibold mb-4">Top Courses</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow-lg p-4 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+            <div class="h-40 bg-gray-200 rounded-lg mb-4">
+                 <img src="images/java.jpg" class="w-150 h-40">
+            </div>
+            <h3 class="font-bold">Java Programming</h3>
+            <p class="text-gray-500">Progress: 80%</p>
+            <button class="mt-3 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-300">Continue</button>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-4 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+            <div class="h-40 bg-gray-200 rounded-lg mb-4">
+                <img src="images/python.jpg" class="w-150 h-40">
+            </div>
+            <h3 class="font-bold">Python</h3>
+            <p class="text-gray-500">Progress: 90%</p>
+             <button class="mt-3 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-300">Continue</button>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-4 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+            <div class="h-40 bg-gray-200 rounded-lg mb-4">
+                <img src="images/dbms.jpg" class="w-150 h-40">
+            </div>
+            <h3 class="font-bold">DBMS</h3>
+            <p class="text-gray-500">Progress: 70%</p>
+            <button class="mt-3 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-300">Continue</button>
+        </div>
+    </div>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-6">
+    <h2 class="text-xl font-semibold mb-4"> Activity Feed</h2>
+    <div class="space-y-4">
+        <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center">G</div>
+            <div>
+                <p>Completed Java Quiz</p>
+                <span class="text-gray-500 text-sm">2 min ago</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-4">
+           <div class="w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center">G</div>
+            <div>
+                <p>Uploaded Assignment</p>
+                <span class="text-gray-500 text-sm">20 min ago</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-4">
+           <div class="w-10 h-10 rounded-full bg-orange-500 text-white flex items-center justify-center">G</div>
+            <div>
+                <p>Scored 95% in Java Test</p>
+                <span class="text-gray-500 text-sm">1 hour ago</span>
+            </div>
+        </div>
+    </div>
+</div>
+        </main>
+    </div>
+</div>
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const sidebar = document.getElementById("sidebar");
+menuBtn.addEventListener("click", () => {
+    sidebar.classList.toggle("-translate-x-full");
+});
+</script>
+</body>
+</html>
